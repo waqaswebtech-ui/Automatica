@@ -73,7 +73,7 @@ export function HeroVideo() {
       <div className="absolute inset-x-0 bottom-0 -z-10 h-1/3 bg-gradient-to-t from-navy-950/60 to-transparent" />
 
       <div className="container-x flex flex-col items-center pt-20 text-center">
-        <h1 className="text-display text-[5.2vw] whitespace-nowrap text-white sm:text-[4.4vw] md:text-[4.1vw] lg:text-[40px] xl:text-[48px] 2xl:text-[54px]">
+        <h1 className="text-display text-[20px] whitespace-nowrap max-[359px]:whitespace-normal text-white sm:text-[4.4vw] md:text-[4.1vw] lg:text-[40px] xl:text-[48px] 2xl:text-[54px]">
           <m.span
             className="inline-block"
             initial={{ opacity: 0, y: 28 }}
