@@ -73,14 +73,14 @@ export function HeroVideo() {
       <div className="absolute inset-x-0 bottom-0 -z-10 h-1/3 bg-gradient-to-t from-navy-950/60 to-transparent" />
 
       <div className="container-x flex flex-col items-center pt-20 text-center">
-        <h1 className="text-display text-[7vw] whitespace-nowrap text-white sm:text-[6vw] md:text-[5.6vw] lg:text-[52px] xl:text-[60px] 2xl:text-[66px]">
+        <h1 className="text-display text-[5.2vw] whitespace-nowrap text-white sm:text-[4.4vw] md:text-[4.1vw] lg:text-[40px] xl:text-[48px] 2xl:text-[54px]">
           <m.span
             className="inline-block"
             initial={{ opacity: 0, y: 28 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.2, ease }}
           >
-            Automatic Doors &amp; <span className="text-sky-300">Shutters</span>
+            Automatic Access &amp; <span className="text-sky-300">Security Solutions</span>
           </m.span>
         </h1>
 
