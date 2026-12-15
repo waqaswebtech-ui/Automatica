@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #1687d9;
+  --color-brand-600: #0f74bd;
+  --color-brand-700: #0c5f9c;
+  --color-navy: #123b5d;
+  --color-navy-900: #0b2740;
+  --color-navy-950: #071b2d;
+  --color-ice: #eaf5fc;
+  --color-mist: #f5f9fc;
+  --color-ink: #172b3a;
+  --color-slate: #647789;
+  --color-line: #e2ebf2;
+  --color-whatsapp: #1fa855;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-manrope), var(--font-inter), ui-sans-serif, sans-serif;
+
+  --shadow-card: 0 1px 2px rgb(18 59 93 / 0.04), 0 8px 24px -12px rgb(18 59 93 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(18 59 93 / 0.05), 0 24px 48px -20px rgb(18 59 93 / 0.28);
+  --shadow-header: 0 1px 0 rgb(18 59 93 / 0.06), 0 10px 30px -18px rgb(18 59 93 / 0.25);
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-hero-progress: hero-progress 8s linear forwards;
+
+  @keyframes hero-progress {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 6rem;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    font-feature-settings: "cv11", "ss01";
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-navy;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+  p { text-wrap: pretty; }
+  ::selection { background: var(--color-brand); color: white; }
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-[1280px] px-5 sm:px-8 lg:px-10;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2.5 font-display text-[0.8125rem] font-semibold tracking-[0.02em] text-brand;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply h-px w-7 bg-current;
+  }
+  .eyebrow-light { @apply text-sky-300; }
+  .section { @apply py-20 md:py-28; }
+  .h-section {
+    @apply text-[2rem] leading-[1.12] font-bold sm:text-[2.5rem] lg:text-[2.875rem];
+  }
+  .lead { @apply text-[1.0625rem] leading-relaxed text-slate md:text-lg; }
+  .prose-body p { @apply mb-4 leading-[1.75] text-slate last:mb-0; }
+  .grid-lines {
+    background-image:
+      linear-gradient(to right, rgb(255 255 255 / 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.06) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+  .grid-lines-dark {
+    background-image:
+      linear-gradient(to right, rgb(18 59 93 / 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(18 59 93 / 0.05) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+}
