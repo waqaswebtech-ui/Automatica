@@ -84,6 +84,15 @@ export function HeroVideo() {
           </m.span>
         </h1>
 
+        <m.p
+          className="mt-3 max-w-[34rem] text-[0.9375rem] leading-relaxed text-white/85 sm:mt-4 sm:text-base md:max-w-[40rem] md:text-lg"
+          initial={{ opacity: 0, y: 18 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.9, delay: 0.35, ease }}
+        >
+          Modern automatic doors, roller shutters, and parking barrier systems for commercial, industrial, and residential spaces.
+        </m.p>
+
         <m.div
           className="mt-6 flex w-full max-w-sm flex-col gap-3 sm:mt-8 sm:w-auto sm:max-w-none sm:flex-row sm:gap-4"
           initial={{ opacity: 0, y: 18 }}
