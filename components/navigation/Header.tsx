@@ -103,12 +103,12 @@ export function Header() {
 
         {/* Main bar */}
         <div className="container-x relative flex h-[72px] items-center justify-between gap-6 lg:h-20">
-          {/* Mobile / tablet: small quote button on the left, logo centred, menu on the right */}
+          {/* Mobile / tablet: menu on the left, logo centred, small quote button on the right */}
           <a
             href={whatsappLink(WA_MESSAGES.quote)}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex h-8 items-center rounded-full bg-brand px-3 font-display text-[12px] leading-none font-bold whitespace-nowrap sm:h-9 sm:px-3.5 sm:text-[13px] text-white shadow-[0_6px_16px_-6px_rgba(22,135,217,0.7)] transition-colors hover:bg-navy lg:hidden"
+            className="order-last inline-flex h-8 items-center rounded-full bg-brand px-3 font-display text-[12px] leading-none font-bold whitespace-nowrap sm:h-9 sm:px-3.5 sm:text-[13px] text-white shadow-[0_6px_16px_-6px_rgba(22,135,217,0.7)] transition-colors hover:bg-navy lg:hidden"
           >
             Get a Quote
           </a>
@@ -175,7 +175,7 @@ export function Header() {
             </ul>
           </nav>
 
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 max-lg:order-first">
             <a
               href={site.phone.href}
               className={cn(
