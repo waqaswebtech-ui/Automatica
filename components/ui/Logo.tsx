@@ -17,7 +17,7 @@ export function Logo({ tone = "dark", className, priority }: LogoProps) {
   return (
     <Link href="/" aria-label="Automatica home" className={cn("relative inline-flex shrink-0", className)}>
       <Image
-        src={tone === "light" ? "/images/brand/automatica-logo-white.png" : "/images/brand/automatica-logo-navy.png"}
+        src={tone === "light" ? "/images/brand/logo-white.png" : "/images/brand/logo-navy.png"}
         alt="Automatica"
         width={1029}
         height={314}

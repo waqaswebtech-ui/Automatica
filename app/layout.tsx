@@ -65,7 +65,7 @@ const localBusiness = {
   description: site.description,
   url: SITE_URL,
   image: absoluteUrl("/opengraph-image.jpg"),
-  logo: absoluteUrl("/images/brand/automatica-logo-navy.png"),
+  logo: absoluteUrl("/images/brand/logo-navy.png"),
   telephone: site.phone.international.replace(/\s/g, ""),
   address: {
     "@type": "PostalAddress",

@@ -102,10 +102,23 @@ export function Header() {
         </div>
 
         {/* Main bar */}
-        <div className="container-x flex h-[72px] items-center justify-between gap-6 lg:h-20">
-          <Link href="/" aria-label="Automatica home" className="relative block h-9 w-[118px] shrink-0 lg:h-11 lg:w-[144px]">
+        <div className="container-x relative flex h-[72px] items-center justify-between gap-6 lg:h-20">
+          {/* Mobile / tablet: small quote button on the left, logo centred, menu on the right */}
+          <a
+            href={whatsappLink(WA_MESSAGES.quote)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex h-8 items-center rounded-full bg-brand px-3 font-display text-[12px] leading-none font-bold whitespace-nowrap sm:h-9 sm:px-3.5 sm:text-[13px] text-white shadow-[0_6px_16px_-6px_rgba(22,135,217,0.7)] transition-colors hover:bg-navy lg:hidden"
+          >
+            Get a Quote
+          </a>
+          <Link
+            href="/"
+            aria-label="Automatica home"
+            className="absolute top-1/2 left-1/2 block h-[26px] w-[84px] shrink-0 min-[360px]:h-8 min-[360px]:w-[104px] sm:h-9 sm:w-[118px] -translate-x-1/2 -translate-y-1/2 lg:static lg:h-11 lg:w-[144px] lg:translate-x-0 lg:translate-y-0"
+          >
             <Image
-              src="/images/brand/automatica-logo-white.png"
+              src="/images/brand/logo-white.png"
               alt="Automatica"
               fill
               sizes="150px"
@@ -114,7 +127,7 @@ export function Header() {
               className={cn("object-contain transition-opacity duration-300", solid ? "opacity-0" : "opacity-100")}
             />
             <Image
-              src="/images/brand/automatica-logo-navy.png"
+              src="/images/brand/logo-navy.png"
               alt=""
               fill
               sizes="150px"
@@ -179,7 +192,7 @@ export function Header() {
               href={whatsappLink(WA_MESSAGES.quote)}
               target="_blank"
               rel="noopener noreferrer"
-              className={buttonClasses("primary", "sm", "hidden sm:inline-flex h-11 px-5")}
+              className={buttonClasses("primary", "sm", "max-lg:hidden h-11 px-5")}
             >
               Get a Quote
               <ArrowRight className="size-4 transition-transform duration-300 group-hover/btn:translate-x-0.5" aria-hidden />

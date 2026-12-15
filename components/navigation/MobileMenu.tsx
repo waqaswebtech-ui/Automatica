@@ -54,7 +54,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
           >
             <div className="flex h-[72px] items-center justify-between border-b border-line px-5">
               <Link href="/" onClick={onClose} className="relative block h-8 w-[105px]" aria-label="Automatica home">
-                <Image src="/images/brand/automatica-logo-navy.png" alt="Automatica" fill sizes="110px" unoptimized className="object-contain" />
+                <Image src="/images/brand/logo-navy.png" alt="Automatica" fill sizes="110px" unoptimized className="object-contain" />
               </Link>
               <button
                 ref={closeRef}

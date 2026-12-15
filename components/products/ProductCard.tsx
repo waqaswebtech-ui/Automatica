@@ -39,10 +39,10 @@ export function ProductCard({ product, showCategory = true, className }: { produ
           </Link>
         </h3>
         <p className="mt-2.5 flex-1 text-[0.9375rem] leading-relaxed text-slate">{product.short}</p>
-        <div className="mt-6 flex flex-col gap-2 border-t border-line pt-5 @[19rem]:flex-row @[19rem]:items-center">
+        <div className="mt-6 flex flex-col gap-2 border-t border-line pt-5 @[23rem]:flex-row @[23rem]:items-center">
           <Link
             href={href}
-            className="inline-flex h-10 w-full flex-1 items-center justify-center gap-1.5 rounded-full border border-line font-display text-sm font-semibold text-navy transition-colors hover:border-brand hover:text-brand"
+            className="inline-flex h-11 w-full items-center @[23rem]:flex-1 whitespace-nowrap px-4 justify-center gap-1.5 rounded-full border border-line font-display text-sm font-semibold text-navy transition-colors hover:border-brand hover:text-brand"
             aria-label={`View details: ${product.name}`}
           >
             View Details
@@ -52,7 +52,7 @@ export function ProductCard({ product, showCategory = true, className }: { produ
             href={whatsappLink(WA_MESSAGES.product(product.name))}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex h-10 w-full flex-1 items-center justify-center gap-1.5 rounded-full bg-ice font-display text-sm font-semibold text-brand transition-colors hover:bg-brand hover:text-white"
+            className="inline-flex h-11 w-full items-center @[23rem]:flex-1 whitespace-nowrap px-4 justify-center gap-1.5 rounded-full bg-ice font-display text-sm font-semibold text-brand transition-colors hover:bg-brand hover:text-white"
             aria-label={`Request a quote for ${product.name} on WhatsApp`}
           >
             <WhatsAppIcon className="size-3.5" />

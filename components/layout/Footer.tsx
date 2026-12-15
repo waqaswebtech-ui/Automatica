@@ -22,7 +22,7 @@ export function Footer() {
         <div className="grid gap-12 py-16 md:grid-cols-2 md:py-20 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-4">
             <Link href="/" aria-label="Automatica home" className="relative block h-10 w-[131px]">
-              <Image src="/images/brand/automatica-logo-white.png" alt="Automatica" fill sizes="140px" unoptimized className="object-contain" />
+              <Image src="/images/brand/logo-white.png" alt="Automatica" fill sizes="140px" unoptimized className="object-contain" />
             </Link>
             <p className="mt-6 max-w-sm text-[0.9375rem] leading-relaxed">
               Automatic doors, roller shutters, automatic barriers and security shutter doors for homes, businesses and
