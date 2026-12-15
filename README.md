@@ -67,7 +67,7 @@ app/
   icon.png apple-icon.png opengraph-image.jpg
 components/
   navigation/   Header (sticky, mega-menu), MobileMenu (accordion)
-  hero/         HeroVideo (3-clip video sequence with poster fallback)
+  hero/         HeroVideo (orientation-matched video, one-line heading, two buttons)
   sections/     Homepage and shared sections (CTA, contact, gallery, industries…)
   products/     CategoryCard, ProductCard
   forms/        ContactForm (validation + WhatsApp / webhook submission)
@@ -80,9 +80,10 @@ data/
   gallery.ts     Gallery items (built from product photos)
 lib/site.ts      Business details, WhatsApp link helpers, site URL
 public/
-  images/products/   25 product photographs (from the supplied Photos folder)
+  images/products/       25 portrait product photographs, original full resolution
+  images/products-wide/  25 landscape photos (first photo set) used for wide banners and social previews
   images/brand/      Logo (white + navy versions, original JPG)
-  videos/            Hero videos: desktop 720p, mobile 480p, posters (audio removed)
+  videos/            Hero videos: landscape (desktop/laptop) and portrait (phones/portrait tablets), first-frame posters, audio removed
 ```
 
 ## Adding or editing products
@@ -99,5 +100,5 @@ automatically on the next build. Set `featured: true` to show it on the homepage
 - Hero videos load only on the client; the poster image is the first paint. Only the active and next clip are fetched.
   Mobile gets 480p versions. Video is skipped for reduced-motion and data-saver users.
 - Images are served through `next/image` (AVIF/WebP, responsive sizes, lazy loaded).
-- Fonts (Manrope, Inter) are self-hosted by `next/font`.
+- Fonts (Nunito Sans for headings, navigation and text; Lato 900 for the hero heading) are self-hosted by `next/font`.
 - All animations respect `prefers-reduced-motion`. Menus, lightbox and forms are keyboard accessible.

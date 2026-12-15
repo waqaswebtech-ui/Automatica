@@ -20,7 +20,10 @@ export interface Category {
   /** One or two lines for cards and menus. */
   summary: string;
   intro: string[];
+  /** Portrait product photo (used in cards). */
   image: string;
+  /** Landscape photo for wide banners and backgrounds. */
+  banner: string;
   imageAlt: string;
   applications: InfoItem[];
   benefits: InfoItem[];
@@ -33,7 +36,10 @@ export interface Product {
   /** Name exactly as written in the supplied product PDF. */
   name: string;
   category: CategorySlug;
+  /** Portrait, full-resolution product photo. */
   image: string;
+  /** Landscape photo of the same product for wide layouts and social previews. */
+  wideImage: string;
   imageAlt: string;
   short: string;
   metaTitle: string;

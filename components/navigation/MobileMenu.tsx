@@ -76,7 +76,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
                         type="button"
                         onClick={() => setProductsOpen((v) => !v)}
                         aria-expanded={productsOpen}
-                        className="flex w-full items-center justify-between py-3.5 font-display text-lg font-semibold text-navy"
+                        className="flex w-full items-center justify-between py-3.5 font-display text-[17px] leading-[22px] font-semibold text-navy"
                       >
                         {link.label}
                         <ChevronDown className={cn("size-5 transition-transform duration-300", productsOpen && "rotate-180")} />
@@ -123,7 +123,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
                     </li>
                   ) : (
                     <li key={link.href} className="py-1">
-                      <Link href={link.href} onClick={onClose} className="block py-3.5 font-display text-lg font-semibold text-navy">
+                      <Link href={link.href} onClick={onClose} className="block py-3.5 font-display text-[17px] leading-[22px] font-semibold text-navy">
                         {link.label}
                       </Link>
                     </li>

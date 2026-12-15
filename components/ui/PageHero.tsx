@@ -25,7 +25,7 @@ export function PageHero({ title, eyebrow, text, crumbs, image, imageAlt = "", c
           fill
           preload
           fetchPriority="high"
-          quality={70}
+          quality={90}
           sizes="100vw"
           className="-z-20 object-cover opacity-55"
         />
@@ -38,7 +38,7 @@ export function PageHero({ title, eyebrow, text, crumbs, image, imageAlt = "", c
         </Reveal>
         <Reveal delay={0.08} className="mt-8 max-w-3xl">
           {eyebrow && <p className="eyebrow eyebrow-light mb-4">{eyebrow}</p>}
-          <h1 className="text-[2.375rem] leading-[1.08] font-bold text-white sm:text-5xl lg:text-[3.5rem]">{title}</h1>
+          <h1 className="text-[2.25rem] leading-[1.15] font-black text-white sm:text-[2.75rem] sm:leading-[1.15] lg:text-[48px] lg:leading-[54px]">{title}</h1>
           {text && <div className="mt-6 max-w-2xl text-[1.0625rem] leading-relaxed text-white/75 md:text-lg">{text}</div>}
         </Reveal>
         {children && (

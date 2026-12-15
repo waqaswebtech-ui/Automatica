@@ -17,13 +17,13 @@ export function ProductCard({ product, showCategory = true, className }: { produ
         className,
       )}
     >
-      <Link href={href} className="relative block aspect-[16/11] overflow-hidden bg-mist" tabIndex={-1} aria-hidden>
+      <Link href={href} className="relative block aspect-[4/5] overflow-hidden bg-mist" tabIndex={-1} aria-hidden>
         <Image
           src={product.image}
           alt=""
           fill
-          sizes="(min-width: 1280px) 25vw, (min-width: 768px) 33vw, (min-width: 640px) 50vw, 100vw"
-          quality={70}
+          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+          quality={90}
           className="object-cover transition-transform duration-[1200ms] ease-out-expo group-hover:scale-[1.05]"
         />
         {showCategory && (
@@ -33,7 +33,7 @@ export function ProductCard({ product, showCategory = true, className }: { produ
         )}
       </Link>
       <div className="flex flex-1 flex-col p-6">
-        <h3 className="text-lg leading-snug font-bold">
+        <h3 className="text-lg leading-snug font-black">
           <Link href={href} className="transition-colors hover:text-brand">
             {product.name}
           </Link>

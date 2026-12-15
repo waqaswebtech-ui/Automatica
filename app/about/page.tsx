@@ -45,7 +45,7 @@ export default function AboutPage() {
         title="Entrances that work better, every day"
         text="Automatica offers automatic doors, roller shutters, automatic barriers and security shutter doors from Johar Town, Lahore."
         crumbs={[{ label: "About Us", href: "/about/" }]}
-        image="/images/products/sensor-doors.jpg"
+        image="/images/products-wide/sensor-doors.jpg"
       />
 
       <section className="section">
@@ -75,13 +75,13 @@ export default function AboutPage() {
           </div>
           <div className="grid grid-cols-2 gap-4 lg:col-span-6">
             <ImageReveal className="relative row-span-2 aspect-[3/4.2] overflow-hidden rounded-3xl bg-mist">
-              <Image src="/images/products/automatic-glass-doors.jpg" alt="Automatic glass doors at a commercial entrance" fill sizes="(min-width:1024px) 25vw, 50vw" quality={75} className="object-cover" />
+              <Image src="/images/products/automatic-glass-doors.jpg" alt="Automatic glass doors at a commercial entrance" fill sizes="(min-width:1024px) 25vw, 50vw" quality={90} className="object-cover" />
             </ImageReveal>
             <ImageReveal delay={0.1} className="relative aspect-square overflow-hidden rounded-3xl bg-mist">
-              <Image src="/images/products/remote-control-barriers.jpg" alt="Remote control barrier at a gate" fill sizes="(min-width:1024px) 25vw, 50vw" quality={70} className="object-cover" />
+              <Image src="/images/products/remote-control-barriers.png" alt="Remote control barrier at a gate" fill sizes="(min-width:1024px) 25vw, 50vw" quality={90} className="object-cover" />
             </ImageReveal>
             <ImageReveal delay={0.2} className="relative aspect-square overflow-hidden rounded-3xl bg-mist">
-              <Image src="/images/products/polycarbonate-shutters.jpg" alt="Polycarbonate shutter on a store front" fill sizes="(min-width:1024px) 25vw, 50vw" quality={70} className="object-cover" />
+              <Image src="/images/products/polycarbonate-shutters.jpg" alt="Polycarbonate shutter on a store front" fill sizes="(min-width:1024px) 25vw, 50vw" quality={90} className="object-cover" />
             </ImageReveal>
           </div>
         </div>
@@ -98,7 +98,7 @@ export default function AboutPage() {
                 <span className="grid size-12 place-items-center rounded-2xl bg-brand text-white">
                   <s.icon className="size-5" aria-hidden />
                 </span>
-                <h3 className="mt-6 text-xl font-bold text-white">{s.title}</h3>
+                <h3 className="mt-6 text-xl font-black text-white">{s.title}</h3>
                 <p className="mt-3 text-[0.9375rem] leading-relaxed text-white/65">{s.text}</p>
               </Reveal>
             ))}

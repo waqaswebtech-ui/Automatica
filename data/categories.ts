@@ -1,3 +1,4 @@
+import { img, wide } from "./products";
 import type { Category, CategorySlug } from "./types";
 
 export const categories: Category[] = [
@@ -15,7 +16,8 @@ export const categories: Category[] = [
       "An automatic door opens as someone approaches and closes behind them. Entrances stay clear, people do not have to touch handles, and air-conditioned air stays inside for longer. It also gives the front of a building a clean, modern look.",
       "Our automatic door range covers sliding, swing, sensor, glass and aluminium doors for shops, malls, offices, hospitals, hotels and residential buildings in Lahore and across Pakistan.",
     ],
-    image: "/images/products/automatic-sliding-doors.jpg",
+    image: img("automatic-sliding-doors"),
+    banner: wide("automatic-sliding-doors"),
     imageAlt: "Automatic sliding glass doors at the entrance of a modern commercial building",
     applications: [
       { title: "Shopping malls & retail", text: "Busy entrances where customers walk in and out all day." },
@@ -54,7 +56,8 @@ export const categories: Category[] = [
       "Roller shutters protect shopfronts, garages, warehouses and openings of almost any size. When open, the shutter rolls up neatly above the opening. When closed, it secures the space behind it.",
       "We offer automatic and manual roller shutters in MS, aluminium, grill, polycarbonate, perforated and Plygarmet options, so you can choose the right balance of security, visibility and budget for your property.",
     ],
-    image: "/images/products/automatic-roller-shutters.jpg",
+    image: img("automatic-roller-shutters"),
+    banner: wide("automatic-roller-shutters"),
     imageAlt: "Roller shutter rolled up above a wide opening on a commercial building",
     applications: [
       { title: "Shops & markets", text: "Securing shopfronts after business hours." },
@@ -93,7 +96,8 @@ export const categories: Category[] = [
       "Automatic barriers control vehicle entry and exit at parking areas, plazas, offices, hospitals, housing societies and factories. The barrier arm lifts to let a vehicle through and lowers again behind it, giving guards and parking staff better control of the gate.",
       "Our range includes automatic boom barriers, E-Tech barriers, remote control barriers, sensor barriers, car parking barriers and wall-mounted barriers for different lane sizes and site layouts.",
     ],
-    image: "/images/products/car-parking-barriers.jpg",
+    image: img("car-parking-barriers"),
+    banner: wide("car-parking-barriers"),
     imageAlt: "Automatic car parking barrier at the entrance of a multi-storey parking building",
     applications: [
       { title: "Commercial parking", text: "Entry and exit lanes at plazas and shopping malls." },
@@ -132,7 +136,8 @@ export const categories: Category[] = [
       "For factories, warehouses, loading bays, commercial buildings and high-value stores, the door is often the first line of security. These openings are usually larger, used more often and need a stronger door.",
       "Our security and industrial door range covers MS shutter doors, aluminium shutter doors, industrial and commercial shutter doors, security grill shutters and high-security shutters.",
     ],
-    image: "/images/products/industrial-shutter-doors.jpg",
+    image: img("industrial-shutter-doors"),
+    banner: wide("industrial-shutter-doors"),
     imageAlt: "Industrial shutter door closed across a wide opening at a warehouse",
     applications: [
       { title: "Factories", text: "Production halls and wide equipment openings." },

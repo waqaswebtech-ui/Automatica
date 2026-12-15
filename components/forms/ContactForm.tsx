@@ -103,7 +103,7 @@ export function ContactForm({ defaultCategory = "" }: { defaultCategory?: string
         <span className="grid size-14 place-items-center rounded-2xl bg-ice text-brand">
           <CheckCircle2 className="size-7" aria-hidden />
         </span>
-        <h3 className="mt-6 text-2xl font-bold">
+        <h3 className="mt-6 text-2xl font-black">
           {status === "sent" ? "Thank you, your inquiry has been sent." : "Your WhatsApp message is ready."}
         </h3>
         <p className="mt-3 leading-relaxed text-slate">

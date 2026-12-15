@@ -8,10 +8,10 @@ export interface GalleryItem {
   category: string;
   href: string;
   /** Visual rhythm for the masonry layout. */
-  shape: "wide" | "tall" | "square";
+  shape: "full" | "tall";
 }
 
-const shapes: GalleryItem["shape"][] = ["tall", "wide", "square", "wide", "tall", "square", "wide"];
+const shapes: GalleryItem["shape"][] = ["full", "tall", "tall", "full", "tall", "full", "tall"];
 
 /**
  * Gallery items are built from the supplied product photographs.
@@ -35,4 +35,4 @@ export const homeGallery = [
   "polycarbonate-shutters",
   "remote-control-barriers",
   "commercial-shutter-doors",
-].map((slug) => gallery.find((g) => g.src.endsWith(`/${slug}.jpg`))!);
+].map((slug) => gallery.find((g) => g.src.includes(`/${slug}.`))!);

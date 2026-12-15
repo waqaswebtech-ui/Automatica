@@ -10,9 +10,8 @@ import type { GalleryItem } from "@/data/gallery";
 import { cn } from "@/lib/cn";
 
 const aspect: Record<GalleryItem["shape"], string> = {
-  tall: "aspect-[4/5]",
-  wide: "aspect-[16/10]",
-  square: "aspect-square",
+  full: "aspect-[9/16]",
+  tall: "aspect-[3/4]",
 };
 
 export function GalleryGrid({ items, filters = false }: { items: GalleryItem[]; filters?: boolean }) {
@@ -65,7 +64,7 @@ export function GalleryGrid({ items, filters = false }: { items: GalleryItem[]; 
                 alt={item.alt}
                 fill
                 sizes="(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                quality={70}
+                quality={90}
                 className="object-cover transition-transform duration-[1200ms] ease-out-expo group-hover:scale-[1.05]"
               />
               <span className="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/10 to-transparent opacity-70 transition-opacity duration-500 group-hover:opacity-100" />
@@ -147,9 +146,9 @@ function Lightbox({ items, index, onChange }: { items: GalleryItem[]; index: num
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.35 }}
-                className="relative aspect-[16/9] w-full max-w-6xl overflow-hidden rounded-2xl"
+                className="relative aspect-[9/16] h-full max-h-[calc(100svh-11rem)] overflow-hidden rounded-2xl"
               >
-                <Image src={item.src} alt={item.alt} fill sizes="(min-width: 1280px) 1200px, 100vw" quality={80} className="object-contain" />
+                <Image src={item.src} alt={item.alt} fill sizes="(min-width: 768px) 560px, 90vw" quality={90} className="object-contain" />
               </m.div>
             </AnimatePresence>
             <button

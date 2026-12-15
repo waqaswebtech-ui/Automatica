@@ -30,8 +30,8 @@ export async function generateMetadata({ params }: PageProps<"/products/[categor
     title: p.metaTitle,
     description: p.metaDescription,
     alternates: { canonical: url },
-    openGraph: { url, title: p.metaTitle, description: p.metaDescription, images: [{ url: p.image, width: 1600, height: 900, alt: p.imageAlt }] },
-    twitter: { title: p.metaTitle, description: p.metaDescription, images: [p.image] },
+    openGraph: { url, title: p.metaTitle, description: p.metaDescription, images: [{ url: p.wideImage, width: 1600, height: 900, alt: p.imageAlt }] },
+    twitter: { title: p.metaTitle, description: p.metaDescription, images: [p.wideImage] },
   };
 }
 
@@ -74,12 +74,12 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
             />
           </Reveal>
           <div className="mt-10 grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
-            <div className="lg:col-span-5">
+            <div className="lg:col-span-7 lg:pr-6">
               <Reveal delay={0.05}>
                 <Link href={categoryHref(cat.slug)} className="eyebrow eyebrow-light mb-5 hover:text-white">
                   {cat.name}
                 </Link>
-                <h1 className="text-[2.375rem] leading-[1.06] font-bold text-white sm:text-5xl lg:text-[3.25rem]">{p.name}</h1>
+                <h1 className="text-[2.25rem] leading-[1.15] font-black text-white sm:text-[2.75rem] sm:leading-[1.15] lg:text-[48px] lg:leading-[54px]">{p.name}</h1>
                 <p className="mt-6 text-[1.0625rem] leading-relaxed text-white/75 md:text-lg">{p.short}</p>
               </Reveal>
               <Reveal delay={0.12} className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -99,15 +99,15 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
                 </p>
               </Reveal>
             </div>
-            <ImageReveal className="relative aspect-[16/10] overflow-hidden rounded-3xl bg-navy lg:col-span-7">
+            <ImageReveal className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-3xl bg-navy lg:col-span-5 lg:max-w-none">
               <Image
                 src={p.image}
                 alt={p.imageAlt}
                 fill
                 preload
                 fetchPriority="high"
-                sizes="(min-width: 1024px) 58vw, 100vw"
-                quality={80}
+                sizes="(min-width: 1280px) 500px, (min-width: 1024px) 40vw, 448px"
+                quality={90}
                 className="object-cover"
               />
             </ImageReveal>
@@ -130,7 +130,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
             </Reveal>
 
             <Reveal delay={0.1} className="mt-12">
-              <h3 className="text-xl font-bold">What it offers</h3>
+              <h3 className="text-xl font-black">What it offers</h3>
               <ul className="mt-5 grid gap-3 sm:grid-cols-2">
                 {p.highlights.map((h) => (
                   <li key={h} className="flex gap-3 rounded-2xl border border-line bg-white p-4 text-[0.9375rem] leading-snug">
@@ -144,7 +144,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
             </Reveal>
 
             <Reveal delay={0.1} className="mt-12">
-              <h3 className="text-xl font-bold">Applications</h3>
+              <h3 className="text-xl font-black">Applications</h3>
               <ul className="mt-5 flex flex-wrap gap-2.5">
                 {p.applications.map((a) => (
                   <li key={a} className="rounded-full border border-line bg-mist px-4 py-2 text-sm font-medium text-navy">
@@ -161,7 +161,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
                 <span className="grid size-12 place-items-center rounded-2xl bg-white/10 text-sky-300">
                   <ClipboardList className="size-6" aria-hidden />
                 </span>
-                <h2 className="mt-6 text-2xl font-bold text-white">Get a quotation</h2>
+                <h2 className="mt-6 text-2xl font-black text-white">Get a quotation</h2>
                 <p className="mt-3 text-[0.9375rem] leading-relaxed text-white/70">
                   Message us on WhatsApp with these details for {p.name.toLowerCase()}:
                 </p>

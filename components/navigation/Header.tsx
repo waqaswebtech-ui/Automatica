@@ -225,11 +225,11 @@ export function Header() {
                     <Link href={categoryHref(cat.slug)} className="group block">
                       <div className="relative aspect-[16/9] overflow-hidden rounded-xl bg-mist">
                         <Image
-                          src={cat.image}
+                          src={cat.banner}
                           alt=""
                           fill
-                          sizes="280px"
-                          quality={70}
+                          sizes="(min-width: 1280px) 300px, 25vw"
+                          quality={90}
                           className="object-cover transition-transform duration-700 ease-out-expo group-hover:scale-105"
                         />
                         <span className="absolute top-3 left-3 rounded-full bg-white/90 px-2.5 py-1 font-display text-[0.6875rem] font-bold text-navy backdrop-blur">
@@ -289,7 +289,7 @@ export function Header() {
 
 function navItemCls(solid: boolean, active: boolean) {
   return cn(
-    "relative inline-flex h-10 items-center rounded-full px-4 font-display text-[0.9375rem] font-semibold transition-colors",
+    "relative inline-flex h-10 items-center rounded-full px-3.5 font-display text-[16px] leading-[22px] font-semibold transition-colors xl:px-4",
     "after:absolute after:inset-x-4 after:bottom-1 after:h-[2px] after:origin-left after:scale-x-0 after:rounded-full after:bg-brand after:transition-transform after:duration-300 hover:after:scale-x-100",
     active && "after:scale-x-100",
     solid ? "text-navy hover:text-brand" : "text-white hover:text-white",

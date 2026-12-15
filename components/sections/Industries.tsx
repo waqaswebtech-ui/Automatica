@@ -78,7 +78,7 @@ export function Industries() {
                     exit={{ opacity: 0 }}
                     transition={{ duration: 0.7 }}
                   >
-                    <Image src={current.image} alt={current.alt} fill sizes="(min-width:1024px) 55vw, 100vw" quality={75} className="object-cover" />
+                    <Image src={current.image} alt={current.alt} fill sizes="(min-width:1024px) 55vw, 100vw" quality={90} className="object-cover" />
                   </m.div>
                 </AnimatePresence>
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/30 to-transparent" />
@@ -91,7 +91,7 @@ export function Industries() {
                       exit={{ opacity: 0, y: -8 }}
                       transition={{ duration: 0.4 }}
                     >
-                      <h3 className="text-2xl font-bold text-white">{current.title}</h3>
+                      <h3 className="text-2xl font-black text-white">{current.title}</h3>
                       <p className="mt-3 max-w-lg text-[0.9375rem] leading-relaxed text-white/75">{current.text}</p>
                       <Link
                         href={categoryHref(current.category)}
@@ -117,10 +117,10 @@ export function Industries() {
               className="relative w-[78%] shrink-0 snap-start overflow-hidden rounded-3xl bg-navy-950 text-white sm:w-[46%]"
             >
               <div className="relative aspect-[4/5]">
-                <Image src={ind.image} alt={ind.alt} fill sizes="(min-width:640px) 46vw, 78vw" quality={70} className="object-cover" />
+                <Image src={ind.portrait} alt={ind.alt} fill sizes="(min-width:640px) 46vw, 78vw" quality={90} className="object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/40 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-6">
-                  <h3 className="text-xl font-bold text-white">{ind.title}</h3>
+                  <h3 className="text-xl font-black text-white">{ind.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-white/75">{ind.text}</p>
                 </div>
               </div>

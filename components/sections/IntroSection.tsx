@@ -21,7 +21,7 @@ export function IntroSection() {
               alt="Automatic sliding doors at a modern office entrance"
               fill
               sizes="(min-width: 1024px) 45vw, 100vw"
-              quality={80}
+              quality={90}
               className="object-cover"
             />
           </ImageReveal>
@@ -31,11 +31,11 @@ export function IntroSection() {
           >
             <div className="relative aspect-[4/3]">
               <Image
-                src="/images/products/automatic-roller-shutters.jpg"
+                src="/images/products-wide/automatic-roller-shutters.jpg"
                 alt="Automatic roller shutter rolled up above an opening"
                 fill
                 sizes="(min-width: 1024px) 22vw, 46vw"
-                quality={70}
+                quality={90}
                 className="object-cover"
               />
             </div>

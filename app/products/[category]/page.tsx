@@ -30,8 +30,8 @@ export async function generateMetadata({ params }: PageProps<"/products/[categor
     title: cat.metaTitle,
     description: cat.metaDescription,
     alternates: { canonical: url },
-    openGraph: { url, title: cat.metaTitle, description: cat.metaDescription, images: [{ url: cat.image, width: 1600, height: 900, alt: cat.imageAlt }] },
-    twitter: { title: cat.metaTitle, description: cat.metaDescription, images: [cat.image] },
+    openGraph: { url, title: cat.metaTitle, description: cat.metaDescription, images: [{ url: cat.banner, width: 1600, height: 900, alt: cat.imageAlt }] },
+    twitter: { title: cat.metaTitle, description: cat.metaDescription, images: [cat.banner] },
   };
 }
 
@@ -52,7 +52,7 @@ export default async function CategoryPage({ params }: PageProps<"/products/[cat
           { label: "Products", href: "/products/" },
           { label: cat.name, href: categoryHref(cat.slug) },
         ]}
-        image={cat.image}
+        image={cat.banner}
         imageAlt={cat.imageAlt}
       >
         <div className="flex flex-col gap-3 sm:flex-row">
@@ -81,7 +81,7 @@ export default async function CategoryPage({ params }: PageProps<"/products/[cat
             </Reveal>
           </div>
           <ImageReveal className="relative aspect-[16/10] overflow-hidden rounded-3xl bg-mist lg:col-span-7">
-            <Image src={items[1]?.image ?? cat.image} alt={items[1]?.imageAlt ?? cat.imageAlt} fill sizes="(min-width: 1024px) 58vw, 100vw" quality={75} className="object-cover" />
+            <Image src={items[1]?.wideImage ?? cat.banner} alt={items[1]?.imageAlt ?? cat.imageAlt} fill sizes="(min-width: 1024px) 58vw, 100vw" quality={90} className="object-cover" />
           </ImageReveal>
         </div>
       </section>
@@ -108,7 +108,7 @@ export default async function CategoryPage({ params }: PageProps<"/products/[cat
             {cat.applications.map((a, i) => (
               <Reveal as="li" key={a.title} delay={(i % 3) * 0.06} className="rounded-2xl border border-line bg-white p-6">
                 <span className="font-display text-xs font-bold text-brand">{String(i + 1).padStart(2, "0")}</span>
-                <h3 className="mt-3 text-lg font-bold">{a.title}</h3>
+                <h3 className="mt-3 text-lg font-black">{a.title}</h3>
                 <p className="mt-2 text-[0.9375rem] leading-relaxed text-slate">{a.text}</p>
               </Reveal>
             ))}
@@ -127,7 +127,7 @@ export default async function CategoryPage({ params }: PageProps<"/products/[cat
                   <span className="grid size-9 place-items-center rounded-full bg-ice text-brand">
                     <Check className="size-4" strokeWidth={2.5} aria-hidden />
                   </span>
-                  <h3 className="mt-4 text-lg font-bold">{b.title}</h3>
+                  <h3 className="mt-4 text-lg font-black">{b.title}</h3>
                   <p className="mt-2 text-[0.9375rem] leading-relaxed text-slate">{b.text}</p>
                 </Reveal>
               ))}
@@ -138,7 +138,7 @@ export default async function CategoryPage({ params }: PageProps<"/products/[cat
               <span className="grid size-12 place-items-center rounded-2xl bg-white/10 text-sky-300">
                 <ClipboardList className="size-6" aria-hidden />
               </span>
-              <h2 className="mt-6 text-2xl font-bold text-white">Before you request a quote</h2>
+              <h2 className="mt-6 text-2xl font-black text-white">Before you request a quote</h2>
               <p className="mt-3 text-[0.9375rem] leading-relaxed text-white/70">
                 These details help us understand your site and suggest suitable options.
               </p>

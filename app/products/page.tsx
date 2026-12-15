@@ -24,7 +24,7 @@ export default function ProductsPage() {
         title="Automatic Doors, Shutters & Barriers"
         text="Four product families, 25 products. Choose a category to see the options, or message us on WhatsApp if you are not sure where to start."
         crumbs={[{ label: "Products", href: "/products/" }]}
-        image="/images/products/automatic-glass-doors.jpg"
+        image="/images/products-wide/automatic-glass-doors.jpg"
       />
 
       <section className="section">
@@ -37,11 +37,11 @@ export default function ProductsPage() {
                 <Reveal className={`lg:col-span-6 ${flip ? "lg:order-2" : ""}`}>
                   <Link href={categoryHref(cat.slug)} className="group relative block aspect-[4/3] overflow-hidden rounded-3xl bg-mist">
                     <Image
-                      src={cat.image}
+                      src={cat.banner}
                       alt={cat.imageAlt}
                       fill
                       sizes="(min-width: 1024px) 50vw, 100vw"
-                      quality={75}
+                      quality={90}
                       className="object-cover transition-transform duration-[1200ms] ease-out-expo group-hover:scale-105"
                     />
                     <span className="absolute top-5 left-5 rounded-full bg-white px-3.5 py-1.5 font-display text-xs font-bold text-navy">

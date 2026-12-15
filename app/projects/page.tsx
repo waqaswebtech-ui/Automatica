@@ -20,7 +20,7 @@ export default function GalleryPage() {
         title="Products in Their Setting"
         text="Browse our automatic doors, roller shutters, barriers and security doors. Filter by category and open any image for a closer look."
         crumbs={[{ label: "Gallery", href: "/projects/" }]}
-        image="/images/products/polycarbonate-shutters.jpg"
+        image="/images/products-wide/polycarbonate-shutters.jpg"
         compact
       />
       <section className="section">

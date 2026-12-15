@@ -14,8 +14,9 @@
   --color-line: #e2ebf2;
   --color-whatsapp: #1fa855;
 
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-manrope), var(--font-inter), ui-sans-serif, sans-serif;
+  --font-sans: var(--font-nunito-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-nunito-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-lato: var(--font-lato-face), ui-sans-serif, system-ui, sans-serif;
 
   --shadow-card: 0 1px 2px rgb(18 59 93 / 0.04), 0 8px 24px -12px rgb(18 59 93 / 0.12);
   --shadow-lift: 0 2px 4px rgb(18 59 93 / 0.05), 0 24px 48px -20px rgb(18 59 93 / 0.28);
@@ -46,12 +47,11 @@
   }
   body {
     @apply bg-white font-sans text-ink antialiased;
-    font-feature-settings: "cv11", "ss01";
-    text-rendering: optimizeLegibility;
+        text-rendering: optimizeLegibility;
   }
   h1, h2, h3, h4 {
-    @apply font-display text-navy;
-    letter-spacing: -0.025em;
+    @apply font-display font-black text-navy;
+    letter-spacing: -0.02em;
     text-wrap: balance;
   }
   p { text-wrap: pretty; }
@@ -76,8 +76,15 @@
   }
   .eyebrow-light { @apply text-sky-300; }
   .section { @apply py-20 md:py-28; }
+  /* Section headings: Nunito Sans 900, 48px / 54px on desktop, scaled for tablet and mobile. */
   .h-section {
-    @apply text-[2rem] leading-[1.12] font-bold sm:text-[2.5rem] lg:text-[2.875rem];
+    @apply text-[2rem] leading-[2.5rem] font-black md:text-[2.5rem] md:leading-[3rem] lg:text-[48px] lg:leading-[54px];
+  }
+  /* Display style: Lato 900, reference 120px / 186px, scaled responsively. */
+  .text-display {
+    font-family: var(--font-lato);
+    font-weight: 900;
+    line-height: 1.55; /* 186 / 120 */
   }
   .lead { @apply text-[1.0625rem] leading-relaxed text-slate md:text-lg; }
   .prose-body p { @apply mb-4 leading-[1.75] text-slate last:mb-0; }

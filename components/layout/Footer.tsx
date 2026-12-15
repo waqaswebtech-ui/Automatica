@@ -131,7 +131,7 @@ export function Footer() {
 }
 
 function FooterTitle({ children }: { children: React.ReactNode }) {
-  return <h2 className="mb-5 font-display text-[0.9375rem] font-bold tracking-normal text-white">{children}</h2>;
+  return <h2 className="mb-5 font-display text-[0.9375rem] font-black tracking-normal text-white">{children}</h2>;
 }
 
 function SocialLink({ href, label, children }: { href: string; label: string; children: React.ReactNode }) {

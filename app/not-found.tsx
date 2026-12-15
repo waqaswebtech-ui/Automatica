@@ -9,7 +9,7 @@ export default function NotFound() {
       <div className="grid-lines absolute inset-0 opacity-60 [mask-image:radial-gradient(ellipse_at_center,black,transparent_70%)]" aria-hidden />
       <div className="container-x relative text-center">
         <p className="font-display text-sm font-bold text-sky-300">404</p>
-        <h1 className="mt-4 text-4xl font-bold text-white sm:text-5xl">This page could not be found</h1>
+        <h1 className="mt-4 text-4xl font-black text-white sm:text-5xl">This page could not be found</h1>
         <p className="mx-auto mt-5 max-w-lg text-lg text-white/70">
           The link may be outdated. Try one of our product categories or go back to the homepage.
         </p>

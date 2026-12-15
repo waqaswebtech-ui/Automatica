@@ -24,7 +24,7 @@ export default function ContactPage() {
         title="Let's Discuss Your Requirements"
         text="Call, WhatsApp or send the form below. Sharing your opening size, location and a few photos helps us suggest suitable options."
         crumbs={[{ label: "Contact Us", href: "/contact/" }]}
-        image="/images/products/automatic-sliding-doors.jpg"
+        image="/images/products-wide/automatic-sliding-doors.jpg"
         compact
       >
         <div className="flex flex-col gap-3 sm:flex-row">

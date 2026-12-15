@@ -17,11 +17,11 @@ export function WhyChoose() {
   return (
     <section className="section relative overflow-hidden bg-navy-950 text-white" aria-labelledby="why-title">
       <Image
-        src="/images/products/high-security-shutters.jpg"
+        src="/images/products-wide/high-security-shutters.jpg"
         alt=""
         fill
         sizes="100vw"
-        quality={70}
+        quality={90}
         className="object-cover opacity-[0.12]"
       />
       <div className="grid-lines absolute inset-0 [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]" aria-hidden />
@@ -46,7 +46,7 @@ export function WhyChoose() {
                     <span className="grid size-12 place-items-center rounded-2xl border border-white/10 bg-white/5 text-sky-300 transition-all duration-500 group-hover:border-brand group-hover:bg-brand group-hover:text-white">
                       <Icon className="size-[22px]" strokeWidth={1.6} aria-hidden />
                     </span>
-                    <h3 className="mt-6 text-lg font-bold text-white">{item.title}</h3>
+                    <h3 className="mt-6 text-lg font-black text-white">{item.title}</h3>
                     <p className="mt-3 text-[0.9375rem] leading-relaxed text-white/60">{item.text}</p>
                   </Reveal>
                 );

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Manrope } from "next/font/google";
+import { Lato, Nunito_Sans } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/navigation/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -8,8 +8,14 @@ import { MotionProvider } from "@/components/ui/MotionProvider";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { SITE_URL, absoluteUrl, site } from "@/lib/site";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap", weight: ["500", "600", "700", "800"] });
+const nunitoSans = Nunito_Sans({
+  subsets: ["latin"],
+  variable: "--font-nunito-sans",
+  weight: ["400", "600", "700", "800", "900"],
+  display: "swap",
+  preload: true,
+});
+const lato = Lato({ subsets: ["latin"], variable: "--font-lato-face", weight: ["900"], display: "swap", preload: true });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -77,7 +83,7 @@ const localBusiness = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-PK" data-scroll-behavior="smooth" className={`${inter.variable} ${manrope.variable}`}>
+    <html lang="en-PK" data-scroll-behavior="smooth" className={`${nunitoSans.variable} ${lato.variable}`}>
       <body className="flex min-h-svh flex-col overflow-x-clip">
         <a
           href="#main"
